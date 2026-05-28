@@ -1,0 +1,111 @@
+<!-- SAVE THIS FILE AS gallery.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Memories With Mom ❤️</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#ff758c,#ff7eb3);
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    h1{
+      font-size:50px;
+      margin-bottom:30px;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:25px;
+      transition:0.4s;
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    .message{
+      margin-top:40px;
+      font-size:26px;
+      line-height:1.7;
+    }
+
+    .back-btn{
+      display:inline-block;
+      margin-top:40px;
+      padding:15px 35px;
+      border-radius:50px;
+      background:white;
+      color:#ff4081;
+      text-decoration:none;
+      font-size:22px;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>❤️ Our Beautiful Memories ❤️</h1>
+
+  <div class="gallery">
+
+    <img src="mom1.jpeg">
+    <img src="mom2.jpeg">
+    <img src="mom3.jpeg">
+    <img src="mom4.jpeg">
+    <img src="mom5.jpeg">
+    <img src="mom6.jpeg">
+    <img src="mom7.jpeg">
+    <img src="mom8.jpeg">
+    <img src="mom9.jpeg">
+    <img src="mom10.jpeg">
+    <img src="mom11.jpeg">
+    <img src="mom12.jpeg">
+    <img src="mom13.jpeg">
+    <img src="mom14.jpeg">
+    <img src="mom15.jpeg">
+    <img src="mom16.jpeg">     
+
+  </div>
+
+  <div class="message">
+    Dear Mom,<br><br>
+
+    Every moment spent with you is special to me.
+    Thank you for being my strength, my happiness,
+    and my forever best friend ❤️<br><br>
+
+    Happy Birthday Once Again 🎂💖
+  </div>
+
+  <a href="index.html" class="back-btn">
+    Back
+  </a>
+
+</body>
+</html>
